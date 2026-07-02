@@ -22,7 +22,7 @@ a spacecraft has been stranded in orbit around the sun.
 you must recover it, 
 as it has special scientific data which could advance human technology signifigantly.
 
-if it is dammaged in the slightest,
+if it is damaged in the slightest,
 it could corrupt the data.
 
 there are several bits of debris in similar orbits. that could lead to confusion...
